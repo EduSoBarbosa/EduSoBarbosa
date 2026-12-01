@@ -21,28 +21,13 @@
 <br />
 
 <!-- ABOUT ME -->
-<table>
-  <tr>
-    <td width="28%" align="center" valign="middle">
-      <img width="1199" height="1312" alt="Logo pessoal versão 2" src="https://github.com/user-attachments/assets/3e973495-c129-420a-8061-0ebd0859357b" />
-    </td>
-    <td width="72%" valign="middle">
-      <h2>Machine Learning Developer</h2>
-      <h3>About Me</h3>
-      <p>
-        I'm <strong>Eduardo Barbosa</strong>, a
-        <strong>Machine Learning Developer</strong> focused on building
-        <strong>neural networks and intelligent systems</strong>
-        for scientific experimentation and real-world applications.
-      </p>
-      <p>
-        My primary area of interest is <strong>Reinforcement Learning</strong>,
-        with an emphasis on autonomous agents, neural network architectures,
-        and experimental model evaluation.
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img
+    width="100%"
+    src="./assets/about-me.svg"
+    alt="About Me - Machine Learning Developer"
+  />
+</p>
 
 <!-- SELECTED PROJECTS -->
 <h2>Selected Projects</h2>

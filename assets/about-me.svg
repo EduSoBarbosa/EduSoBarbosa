@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="410" viewBox="0 0 1500 410" role="img" aria-labelledby="title desc">
+<title id="title">About Me — Machine Learning Developer</title><desc id="desc">Eduardo Barbosa, focused on neural networks, intelligent systems and Reinforcement Learning.</desc>
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#423035"/></pattern></defs>
+<path d="M18 1H1499V391L1481 409H1V18Z" fill="#0b0b0d" stroke="#703035" stroke-width="2"/>
+<path d="M18 1H1499V47H1V18Z" fill="#241215"/><path d="M1 47H1499" stroke="#783039"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" fill="#eae7e7">
+<text x="30" y="30" font-size="17" font-weight="bold" letter-spacing="3">PROFILE / ABOUT ME</text><rect x="1215" y="17" width="10" height="10" fill="#f23b40"/><text x="1240" y="30" font-size="16" letter-spacing="2" fill="#f36b70">ML DEVELOPER</text>
+<rect x="40" y="82" width="7" height="37" fill="#e53920"/>
+<text x="63" y="113" font-size="38" font-weight="bold" letter-spacing="-1">Machine Learning <tspan fill="#ef4248">Developer</tspan></text>
+<path d="M40 137H1468" stroke="#413033"/>
+<text x="40" y="171" font-size="17" letter-spacing="3" fill="#f36b70" font-weight="bold">ABOUT ME</text>
+<g font-size="25" fill="#e1dddd">
+<text x="40" y="218">I'm <tspan font-weight="bold" fill="#fff">Eduardo Barbosa</tspan>, a Machine Learning Developer focused on building</text>
+<text x="40" y="251">neural networks and intelligent systems for scientific experimentation and real-world applications.</text>
+<text x="40" y="315">My primary area of interest is <tspan font-weight="bold" fill="#f36b70">Reinforcement Learning</tspan>, with an emphasis on autonomous</text>
+<text x="40" y="348">agents, neural network architectures, and experimental model evaluation.</text></g></g></svg>
