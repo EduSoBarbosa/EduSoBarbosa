@@ -44,6 +44,18 @@
   </tr>
 </table>
 
+<!-- SELECTED PROJECTS -->
+<h2>Selected Projects</h2>
+
+<p align="center">
+  <a href="https://github.com/EduSoBarbosa/Reinforcement_Learning_Breakout">
+    <img src="./assets/breakout.svg" width="49%" alt="Breakout"/>
+  </a>
+  <a href="https://github.com/EduSoBarbosa/GeoVision">
+    <img src="./assets/geovision.svg" width="49%" alt="GeoVision"/>
+  </a>
+</p>
+
 <h2>GitHub Activity</h2>
 
 <!-- These cards rely on an external service and may occasionally be unavailable. -->

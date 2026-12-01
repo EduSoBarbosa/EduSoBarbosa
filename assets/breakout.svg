@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="790" viewBox="0 0 640 790" role="img" aria-labelledby="title desc">
+<title id="title">Breakout — Reinforcement Learning</title><desc id="desc">Project card with a technical vector illustration of Atari Breakout, project objective and technology stack.</desc>
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#252125" stroke-width="0.65"/></pattern>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.65" fill="#333034"/></pattern>
+<clipPath id="panel"><rect x="26" y="66" width="588" height="411"/></clipPath>
+</defs>
+<path d="M18 1H639V771L621 789H1V18Z" fill="#0b0b0d" stroke="#703035" stroke-width="1.5"/>
+<path d="M18 1H639V43H1V18Z" fill="#241215"/>
+<path d="M1 43H639" stroke="#783039"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace" fill="#eae7e7">
+<text x="26" y="27" font-size="12" font-weight="bold" letter-spacing="2.8">OP-01 / RL LAB</text>
+<rect x="468" y="17" width="7" height="7" fill="#f23b40"/><text x="485" y="26" font-size="11" letter-spacing="1.6" fill="#f36b70">IN PROGRESS</text>
+<rect x="26" y="66" width="588" height="411" fill="#101012" stroke="#413033"/>
+<g clip-path="url(#panel)"><rect x="27" y="99" width="586" height="344" fill="url(#dots)" opacity=".6"/>
+<path d="M26 99H614M26 443H614" stroke="#343034"/>
+<text x="40" y="87" font-size="10" letter-spacing="2" fill="#a19b9e">FIG. 01</text><text x="600" y="87" text-anchor="end" font-size="10" letter-spacing="1.6" fill="#a19b9e">ARCADE LEARNING ENVIRONMENT</text>
+<!-- Isometric base, clean drafting lines -->
+<path d="M111 371L363 298L531 365L277 438Z" fill="#1a171a" stroke="#a19a9d" stroke-width="1.15"/>
+<path d="M111 371L277 438V451L111 384Z" fill="#101013" stroke="#62565a"/>
+<path d="M277 438L531 365V378L277 451Z" fill="#23171b" stroke="#805058"/>
+<path d="M290 444L517 379" stroke="#e43a40" stroke-width="2"/>
+<g fill="none" stroke="#55474c" stroke-width=".65" opacity=".8">
+
+<path d="M136.20 363.70l168 67"/>
+<path d="M161.40 356.40l168 67"/>
+<path d="M186.60 349.10l168 67"/>
+<path d="M211.80 341.80l168 67"/>
+<path d="M237.00 334.50l168 67"/>
+<path d="M262.20 327.20l168 67"/>
+<path d="M287.40 319.90l168 67"/>
+<path d="M312.60 312.60l168 67"/>
+<path d="M337.80 305.30l168 67"/>
+<path d="M134.71 380.57l252 -73"/>
+<path d="M158.43 390.14l252 -73"/>
+<path d="M182.14 399.71l252 -73"/>
+<path d="M205.86 409.29l252 -73"/>
+<path d="M229.57 418.86l252 -73"/>
+<path d="M253.29 428.43l252 -73"/>
+</g>
+<!-- Screen support -->
+<path d="M293 337L346 322L378 335L325 351Z" fill="#272126" stroke="#80747a"/>
+<path d="M309 307L333 300V337L309 344Z" fill="#1b181c" stroke="#aaa0a5"/>
+<!-- Display extrusion and face -->
+<path d="M168 148L429 119L442 128V342L181 373L168 363Z" fill="#211c21" stroke="#b8afb3" stroke-width="1.2"/>
+<path d="M168 148L181 157L442 128M181 157V373" fill="none" stroke="#8c8086"/>
+<g transform="matrix(1,-0.115,0,1,190,166)">
+<rect width="240" height="194" fill="#09090b" stroke="#7d7378"/>
+<rect x="9" y="18" width="222" height="163" fill="url(#grid)" stroke="#32292e"/>
+<text x="10" y="12" font-size="7" letter-spacing="1" fill="#b3a9ad">BREAKOUT / ALE</text><text x="230" y="12" text-anchor="end" font-size="7" fill="#b3a9ad">OBS. 84 × 84</text>
+
+<rect x="13" y="27" width="16" height="7" fill="#f04449"/>
+<rect x="31" y="27" width="16" height="7" fill="#f04449"/>
+<rect x="49" y="27" width="16" height="7" fill="#f04449"/>
+<rect x="67" y="27" width="16" height="7" fill="#f04449"/>
+<rect x="85" y="27" width="16" height="7" fill="#f04449"/>
+<rect x="103" y="27" width="16" height="7" fill="#f04449"/>
+<rect x="121" y="27" width="16" height="7" fill="#f04449"/>
+<rect x="139" y="27" width="16" height="7" fill="#f04449"/>
+<rect x="157" y="27" width="16" height="7" fill="#f04449"/>
+<rect x="175" y="27" width="16" height="7" fill="#f04449"/>
+<rect x="193" y="27" width="16" height="7" fill="#f04449"/>
+<rect x="211" y="27" width="16" height="7" fill="#f04449"/>
+<rect x="13" y="37" width="16" height="7" fill="#ce3038"/>
+<rect x="31" y="37" width="16" height="7" fill="#ce3038"/>
+<rect x="49" y="37" width="16" height="7" fill="#ce3038"/>
+<rect x="67" y="37" width="16" height="7" fill="#ce3038"/>
+<rect x="85" y="37" width="16" height="7" fill="#ce3038"/>
+<rect x="103" y="37" width="16" height="7" fill="#ce3038"/>
+<rect x="121" y="37" width="16" height="7" fill="#ce3038"/>
+<rect x="139" y="37" width="16" height="7" fill="#ce3038"/>
+<rect x="157" y="37" width="16" height="7" fill="#ce3038"/>
+<rect x="175" y="37" width="16" height="7" fill="#ce3038"/>
+<rect x="193" y="37" width="16" height="7" fill="#ce3038"/>
+<rect x="211" y="37" width="16" height="7" fill="#ce3038"/>
+<rect x="13" y="47" width="16" height="7" fill="#ac2933"/>
+<rect x="31" y="47" width="16" height="7" fill="#ac2933"/>
+<rect x="49" y="47" width="16" height="7" fill="#ac2933"/>
+<rect x="67" y="47" width="16" height="7" fill="#ac2933"/>
+<rect x="85" y="47" width="16" height="7" fill="#ac2933"/>
+<rect x="103" y="47" width="16" height="7" fill="#ac2933"/>
+<rect x="121" y="47" width="16" height="7" fill="#ac2933"/>
+<rect x="139" y="47" width="16" height="7" fill="#ac2933"/>
+<rect x="157" y="47" width="16" height="7" fill="#ac2933"/>
+<rect x="175" y="47" width="16" height="7" fill="#ac2933"/>
+<rect x="193" y="47" width="16" height="7" fill="#ac2933"/>
+<rect x="211" y="47" width="16" height="7" fill="#ac2933"/>
+<rect x="13" y="57" width="16" height="7" fill="#87232e"/>
+<rect x="31" y="57" width="16" height="7" fill="#87232e"/>
+<rect x="49" y="57" width="16" height="7" fill="#87232e"/>
+<rect x="67" y="57" width="16" height="7" fill="#87232e"/>
+<rect x="85" y="57" width="16" height="7" fill="#87232e"/>
+<rect x="103" y="57" width="16" height="7" fill="#87232e"/>
+<rect x="121" y="57" width="16" height="7" fill="#87232e"/>
+<rect x="157" y="57" width="16" height="7" fill="#87232e"/>
+<rect x="175" y="57" width="16" height="7" fill="#87232e"/>
+<rect x="193" y="57" width="16" height="7" fill="#87232e"/>
+<rect x="211" y="57" width="16" height="7" fill="#87232e"/>
+<rect x="13" y="67" width="16" height="7" fill="#63222c"/>
+<rect x="31" y="67" width="16" height="7" fill="#63222c"/>
+<rect x="67" y="67" width="16" height="7" fill="#63222c"/>
+<rect x="85" y="67" width="16" height="7" fill="#63222c"/>
+<rect x="103" y="67" width="16" height="7" fill="#63222c"/>
+<rect x="157" y="67" width="16" height="7" fill="#63222c"/>
+<rect x="175" y="67" width="16" height="7" fill="#63222c"/>
+<rect x="193" y="67" width="16" height="7" fill="#63222c"/>
+<rect x="211" y="67" width="16" height="7" fill="#63222c"/>
+<path d="M105 167L157 111L192 145" fill="none" stroke="#c5bec0" stroke-width="1" stroke-dasharray="4 4" opacity=".8"/>
+<circle cx="157" cy="111" r="3" fill="#f6f2f2"/>
+<rect x="85" y="168" width="42" height="5" fill="#f04449"/>
+<path d="M85 175H127" stroke="#8a3138"/>
+</g>
+<!-- technical callouts -->
+<g fill="none" stroke="#a69a9f" stroke-width=".85"><path d="M157 165H77V202"/><circle cx="157" cy="165" r="2" fill="#e64148" stroke="none"/><path d="M434 228H526V200"/><circle cx="434" cy="228" r="2" fill="#e64148" stroke="none"/></g>
+<text x="43" y="216" font-size="9" letter-spacing="1" fill="#d0c6ca">01 / STATE</text>
+<g transform="translate(48 231)" fill="#111014" stroke="#9b858d" stroke-width=".8">
+<rect x="0" y="0" width="35" height="41"/>
+<rect x="6" y="5" width="35" height="41"/>
+<rect x="12" y="10" width="35" height="41"/>
+<rect x="18" y="15" width="35" height="41"/>
+<path d="M22 23h28m-28 5h28m-20 22h12" stroke="#d5484d" stroke-width="2"/><circle cx="39" cy="40" r="2" fill="#f3eeee" stroke="none"/></g>
+<text x="43" y="299" font-size="8" fill="#94868c">4 FRAMES</text>
+<text x="486" y="184" font-size="9" letter-spacing="1" fill="#d0c6ca">02 / ACTION</text>
+<g font-size="9" fill="#b5a7ad"><text x="486" y="239">0  NOOP</text><text x="486" y="256">1  FIRE</text><text x="486" y="273" fill="#f04b50">2  RIGHT</text><text x="486" y="290">3  LEFT</text></g>
+<path d="M478 265v11" stroke="#f04b50" stroke-width="2"/>
+<text x="40" y="464" font-size="9" letter-spacing="1.4" fill="#a19b9e">PLATE BRK-01</text><text x="600" y="464" text-anchor="end" font-size="9" letter-spacing="1.2" fill="#a19b9e">STATE → POLICY → ACTION</text>
+</g>
+<!-- Editorial typography -->
+<rect x="26" y="504" width="5" height="43" fill="#ed343c"/>
+<text x="43" y="541" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="800" letter-spacing="1">BREAK<tspan fill="#ed343c">OUT</tspan></text>
+<text x="27" y="575" font-size="10" letter-spacing="2" fill="#a59ba0">DEEP REINFORCEMENT LEARNING</text>
+<path d="M26 592H614" stroke="#413033"/>
+<g font-size="10" letter-spacing="1.6" fill="#a59ba0"><text x="27" y="617">OBJECTIVE</text><text x="27" y="680">STACK</text><text x="27" y="724">BASELINE</text></g>
+<g font-size="13"><text x="146" y="617">Train an autonomous agent to play Atari</text><text x="146" y="637">Breakout using a Deep Q-Network.</text><text x="146" y="680" font-size="12" font-weight="bold">PYTORCH / GYMNASIUM / ALE-PY / PYTHON</text><text x="146" y="724">Random policy · 1,000 evaluation episodes</text></g>
+<path d="M26 747H614" stroke="#413033"/><text x="27" y="768" font-size="9" letter-spacing="1.6" fill="#a59ba0">EXPERIMENTAL AI SYSTEMS</text><text x="612" y="768" text-anchor="end" font-size="9" letter-spacing="1.4" fill="#e94c51">RL / 001</text>
+</g></svg>
